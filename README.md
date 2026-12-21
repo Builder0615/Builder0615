@@ -33,9 +33,9 @@
 
 <a href="https://github.com/Builder0615/mask-book"><img align="right" width="21%" src="assets/portfolio/mask-book.svg" alt="mask-read 阅读扩展"></a>
 
-### [mask-read](https://github.com/Builder0615/mask-book) · VS Code 阅读器
+### [mask-read](https://github.com/Builder0615/mask-book) · 阅读扩展
 
-书架在侧栏，正文在状态栏。用快捷键逐行阅读 EPUB、PDF 和 TXT 电子书。
+在 VS Code 侧栏选书，用快捷键在状态栏逐行阅读 EPUB、PDF 和 TXT 电子书。
 
 `TypeScript` `VS Code API`　 [安装扩展 ↗](https://marketplace.visualstudio.com/items?itemName=builder0615.mask-read)
 
