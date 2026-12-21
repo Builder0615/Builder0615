@@ -1,133 +1,55 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark) and (max-width: 700px)" srcset="assets/hero-mobile-dark.svg">
-    <source media="(prefers-color-scheme: light) and (max-width: 700px)" srcset="assets/hero-mobile-light.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-    <img src="assets/hero-light.svg" alt="Builder / 0615 — 把想法焊成真正能用的工具" width="100%">
-  </picture>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Builder0615/my-blog"><img src="https://img.shields.io/badge/READ-THE_NOTES-2B72FF?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=07111D" alt="阅读源码学习笔记"></a>
-  &nbsp;
-  <a href="https://github.com/Builder0615?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE-ALL_BUILDS-FFC857?style=for-the-badge&logo=github&logoColor=07111D&labelColor=07111D" alt="查看所有项目"></a>
-</p>
-
-<p align="center">
-  <code>STATUS</code> building<br>
-  <code>FOCUS</code> cross-device tools &nbsp;·&nbsp; AI workflows &nbsp;·&nbsp; local-first software
-</p>
-
-## 你好，我是 Builder
-
-一个喜欢把「不方便」做成软件的开发者。  
-桌面、移动、AI 工具都在做，但目标始终一样：把复杂流程压缩成一个按钮、一条快捷键，或一条更短的路径。
-
-> 先让它跑起来，再让它变漂亮。
-
-```bash
-$ builder --status
-mode      building
-focus     cross-device & agent tools
-stack     Rust · Tauri · Flutter
-rule      ship small · stay local
-```
-
-## 最近在造什么
-
-<table>
-  <tr>
-    <td width="92" align="center" valign="middle">
-      <img src="assets/phonebridge-icon.svg" width="64" alt="快投屏 PhoneBridge 图标">
-    </td>
-    <td valign="top">
-      <p>
-        <sub>01 / DESKTOP · MULTI-DEVICE</sub><br>
-        <a href="https://github.com/Builder0615/phonebridge"><b>快投屏 / PhoneBridge</b></a><br>
-        <sub>把 iPhone 与 Android 的屏幕、键鼠和文字输入收进一个桌面工作台。</sub>
-      </p>
-      <p><code>Tauri 2</code> <code>Rust</code> <code>React</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="92" align="center" valign="middle">
-      <img src="assets/maskbook-icon.svg" width="64" alt="Mask Book 图标">
-    </td>
-    <td valign="top">
-      <p>
-        <sub>02 / EDITOR TOOL · SHIPPED</sub><br>
-        <a href="https://github.com/Builder0615/mask-book"><b>Mask Book</b></a><br>
-        <sub>藏在 VS Code 状态栏里的本地阅读器，支持 EPUB、FB2、PDF、TXT 等格式。</sub>
-      </p>
-      <p><code>TypeScript</code> <code>VS Code API</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="92" align="center" valign="middle">
-      <img src="assets/agent-notes-icon.svg" width="64" alt="Agent Notes 图标">
-    </td>
-    <td valign="top">
-      <p>
-        <sub>03 / FIELD NOTES · AGENT SYSTEMS</sub><br>
-        <a href="https://github.com/Builder0615/my-blog"><b>Agent Source Notes</b></a><br>
-        <sub>从 Pi 与 Grok Build 源码出发，拆开 Agent loop、session、工具系统和终端界面。</sub>
-      </p>
-      <p><code>Research</code> <code>Documentation</code></p>
-    </td>
-  </tr>
-</table>
-
-**二次开发与工具链**  
-[Cat Download](https://github.com/Builder0615/cat-download) · [MoreTalk](https://github.com/Builder0615/moretalk) · [Toaster](https://github.com/Builder0615/Toaster) · [DecoTV](https://github.com/Builder0615/DecoTV)
-
-<sub>部分项目源自上游开源仓库的二次开发或维护分支；另外还有一些 Android、Flutter 与 Agent 工作流实验在私有仓库里持续迭代。</sub>
-
-## 工具箱
-
 <p>
-  <img src="https://img.shields.io/badge/Rust-DEA584?style=flat-square&logo=rust&logoColor=111827" alt="Rust">
-  <img src="https://img.shields.io/badge/Tauri-24C8DB?style=flat-square&logo=tauri&logoColor=white" alt="Tauri">
-  <img src="https://img.shields.io/badge/Flutter-54C5F8?style=flat-square&logo=flutter&logoColor=white" alt="Flutter">
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue.js">
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+<picture>
+  <source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="assets/portfolio/hello-mobile-dark.svg">
+  <source media="(max-width: 760px)" srcset="assets/portfolio/hello-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio/hello-dark.svg">
+  <img src="assets/portfolio/hello-light.svg" width="100%" alt="你好，我是 Builder，移动端开发工程师。主要使用 Android、iOS、Flutter、Rust 和 Tauri。">
+</picture>
 </p>
 
-`桌面` Rust · Tauri · React  
-`移动` Flutter · Dart · Kotlin · Swift  
-`Web / 服务` TypeScript · Vue · JavaScript  
-`AI / 自动化` Python · Agents · 本地优先工作流
+我喜欢写能和现实世界打交道的代码。工作中，我把蓝牙秤和小票打印机接进了生鲜档口的开单流程。工作之外，我给手机、衣橱和编辑器做了几个小工具。
 
-## 构建遥测
+## <img src="assets/portfolio/star.svg" width="21" alt=""> 精选项目
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark) and (max-width: 700px)" srcset="assets/telemetry-mobile-dark.svg">
-    <source media="(prefers-color-scheme: light) and (max-width: 700px)" srcset="assets/telemetry-mobile-light.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/telemetry-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/telemetry-light.svg">
-    <img src="assets/telemetry-light.svg" alt="Builder0615 的构建数据" width="100%">
-  </picture><br>
-  <sub>工作区快照 · 44 个仓库（公开 + 私有）· 不含 Fork 的 35 个原创项目</sub>
-</p>
+<a href="https://github.com/Builder0615/phonebridge"><img align="right" width="21%" src="assets/portfolio/phonebridge.svg" alt="PhoneBridge 多设备投屏"></a>
 
-<details>
-  <summary><b>我的构建原则</b></summary>
-  <br>
+### [PhoneBridge](https://github.com/Builder0615/phonebridge) · 快投屏
 
-  - 先用最短路径跑通，再补边界条件。
-  - 能本地完成的事，不急着上云。
-  - 插件化是为了减少耦合，不是为了增加配置。
-  - 一个功能如果让日常路径更长，就不应该默认开启。
+在 Mac 或 Windows 上同时投屏多台手机。切换窗口，键鼠就跟着切换设备。
 
-</details>
+`Rust` `Tauri 2` `React`　 [下载桌面版 ↗](https://github.com/Builder0615/phonebridge/releases/latest)
 
-<br>
+---
 
-<p align="center">
-  <sub>BUILD · BREAK · FIX · SHIP</sub><br>
-  <sub>还没有「完成」，只有下一个版本。</sub>
-</p>
+<a href="https://github.com/Builder0615/my-style"><img align="right" width="21%" src="assets/portfolio/my-style.svg" alt="My Style 虚拟试穿"></a>
+
+### [My Style](https://github.com/Builder0615/my-style) · AI 试穿
+
+选一张人像，搭配衣服和姿势，一次试穿三套造型，还能导出穿搭海报。
+
+`Flutter` `Dart`　 [下载 Android 版 ↗](https://github.com/Builder0615/my-style/releases/latest)
+
+---
+
+<a href="https://github.com/Builder0615/mask-book"><img align="right" width="21%" src="assets/portfolio/mask-book.svg" alt="mask-read 阅读扩展"></a>
+
+### [mask-read](https://github.com/Builder0615/mask-book) · VS Code 阅读器
+
+书架在侧栏，正文在状态栏。用快捷键逐行阅读 EPUB、PDF 和 TXT 电子书。
+
+`TypeScript` `VS Code API`　 [安装扩展 ↗](https://marketplace.visualstudio.com/items?itemName=builder0615.mask-read)
+
+---
+
+- **[来财](https://github.com/Builder0615/money-income-release)** · 分析本地导入的 Amazon 运营报告，提供桌面版下载。
+- **[Cat Download](https://github.com/Builder0615/cat-download)** · 基于 [OmniGet](https://github.com/OpenSelena/omniget) 二次开发的下载工具。
+
+## <img src="assets/portfolio/star.svg" width="21" alt=""> 移动端实践
+
+我参与开发的两款 Android 应用在 Google Play 累计下载超过 **100 万次**。这些是我在不同项目里解决过的问题。
+
+- **稳定性**　排查应用退出时的卡顿，修复 ZeroMQ 断连阻塞主线程引起的 ANR，解决并发释放资源时的崩溃问题。
+- **跨端组件**　用 Jetpack Compose 和 SwiftUI 实现同一套反馈流程，支持附上截图、视频和日志。
+- **硬件接入**　为热敏打印机处理图片，用大津法和双峰均值法选取灰度阈值，让黑白小票上的图案更清晰。
+
+[浏览全部公开仓库 →](https://github.com/Builder0615?tab=repositories)　·　[和我交流](https://github.com/Builder0615/Builder0615/issues)
