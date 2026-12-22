@@ -90,4 +90,6 @@ Android 通过 ADB 识别设备，使用 scrcpy 投屏。iPhone 通过 AirPlay �
 - **跨端组件**　用 Jetpack Compose 和 SwiftUI 实现同一套反馈流程，支持附上截图、视频和日志。
 - **硬件接入**　为热敏打印机处理图片，用大津法和双峰均值法选取灰度阈值，让黑白小票上的图案更清晰。
 
+**联系我**　[daihao20000615@gmail.com](mailto:daihao20000615@gmail.com)
+
 [浏览全部公开仓库 →](https://github.com/Builder0615?tab=repositories)　·　[和我交流](https://github.com/Builder0615/Builder0615/issues)
