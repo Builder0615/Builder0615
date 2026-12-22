@@ -7,7 +7,7 @@
 </picture>
 </p>
 
-我喜欢写能和现实世界打交道的代码。工作中，我把蓝牙秤和小票打印机接进了生鲜档口的开单流程。工作之外，我给手机、衣橱和编辑器做了几个小工具。
+我做 Android 和 iOS 应用，也用 Flutter 和 Rust 开发跨平台工具。在生鲜市场的开单项目里，我让手机直接读取电子秤的重量，开完单就能打印小票。
 
 ## <img src="assets/portfolio/star.svg" width="21" alt=""> 精选项目
 
@@ -15,9 +15,16 @@
 
 ### [PhoneBridge](https://github.com/Builder0615/phonebridge) · 快投屏
 
-在 Mac 或 Windows 上同时投屏多台手机。切换窗口，键鼠就跟着切换设备。
+在 macOS 和 Windows 上给每台手机开一个投屏窗口。操作 Android 设备时，键鼠只控制当前选中的那台。
 
 `Rust` `Tauri 2` `React`　 [下载桌面版 ↗](https://github.com/Builder0615/phonebridge/releases/latest)
+
+<details>
+<summary>连接手机与排查问题</summary>
+
+Android 通过 ADB 识别设备，使用 scrcpy 投屏。iPhone 通过 AirPlay 投屏，键鼠操作需单独配置。连接失败时，可以先用应用内的环境检查，再查看[故障排查指南](https://github.com/Builder0615/phonebridge/blob/main/doc/TROUBLESHOOTING.md)。
+
+</details>
 
 ---
 
@@ -25,9 +32,18 @@
 
 ### [My Style](https://github.com/Builder0615/my-style) · AI 试穿
 
-选一张人像，搭配衣服和姿势，一次试穿三套造型，还能导出穿搭海报。
+接入自己的图像服务，用照片试穿衣服并导出海报。也可以在「灵感」页同时生成三套搭配。
 
 `Flutter` `Dart`　 [下载 Android 版 ↗](https://github.com/Builder0615/my-style/releases/latest)
+
+<details>
+<summary>第一次试穿</summary>
+
+1. 从发布页下载 APK，在「设置 → AI 支持」中配置图片生成模型。
+2. 选择一张人像，按需添加服装、姿势或文字描述。点击生成后，所选内容会发送到你配置的服务商。
+3. 在退出应用前，把喜欢的结果保存到相册。应用内不保留生成历史。
+
+</details>
 
 ---
 
@@ -39,16 +55,29 @@
 
 `TypeScript` `VS Code API`　 [安装扩展 ↗](https://marketplace.visualstudio.com/items?itemName=builder0615.mask-read)
 
+<details>
+<summary>离线安装与常用快捷键</summary>
+
+也可以从 [GitHub Releases](https://github.com/Builder0615/mask-book/releases/latest) 下载 VSIX，在 VS Code 中选择「从 VSIX 安装」。
+
+| 默认快捷键 | 操作 |
+| --- | --- |
+| <kbd>Alt</kbd> + <kbd>←</kbd> / <kbd>→</kbd> | 上一行 / 下一行 |
+| <kbd>Alt</kbd> + <kbd>↑</kbd> / <kbd>↓</kbd> | 上一章 / 下一章 |
+| <kbd>Alt</kbd> + <kbd>Space</kbd> | 显示或隐藏阅读行 |
+
+</details>
+
 ---
 
 - **[来财](https://github.com/Builder0615/money-income-release)** · 分析本地导入的 Amazon 运营报告，提供桌面版下载。
-- **[Cat Download](https://github.com/Builder0615/cat-download)** · 基于 [OmniGet](https://github.com/OpenSelena/omniget) 二次开发的下载工具。
+- **[Cat Download](https://github.com/Builder0615/cat-download)** · 基于 OmniGet（现 [LibreGet](https://github.com/OpenSelena/libreget)）二次开发的下载工具。
 
 ## <img src="assets/portfolio/star.svg" width="21" alt=""> 移动端实践
 
-我参与开发的两款 Android 应用在 Google Play 累计下载超过 **100 万次**。这些是我在不同项目里解决过的问题。
+我参与开发的两款 Android 应用在 Google Play 合计下载超过 **100 万次**。
 
-- **稳定性**　排查应用退出时的卡顿，修复 ZeroMQ 断连阻塞主线程引起的 ANR，解决并发释放资源时的崩溃问题。
+- **稳定性**　追查应用退出时的卡顿，修复 ZeroMQ 断连阻塞主线程导致的 ANR，以及并发释放资源时的崩溃。
 - **跨端组件**　用 Jetpack Compose 和 SwiftUI 实现同一套反馈流程，支持附上截图、视频和日志。
 - **硬件接入**　为热敏打印机处理图片，用大津法和双峰均值法选取灰度阈值，让黑白小票上的图案更清晰。
 

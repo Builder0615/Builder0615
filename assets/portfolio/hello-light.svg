@@ -8,11 +8,11 @@
 <style>
 @media (prefers-reduced-motion: no-preference) {
  .float { animation: float 6s ease-in-out infinite }
- .blink { transform-origin: 565px 251px; animation: blink 5.1s ease infinite }
- .caret { animation: type 1.2s step-end infinite }
+ .blink { transform-origin: 565px 251px; animation: blink 7.6s ease-in-out infinite }
+ .caret { animation: type 1.2s step-end 4 }
 }
 @keyframes type { 50% {opacity:0} }
-@keyframes blink {0%,42%,46%,100% {transform:scaleY(1)} 44% {transform:scaleY(.08)}}
+@keyframes blink {0%,24%,27%,72%,75%,78%,81%,100% {transform:scaleY(1)} 25.5%,73.5%,79.5% {transform:scaleY(.07)}}
 @keyframes float {0%,100% {transform:translateY(3px)} 50% {transform:translateY(-5px)}}
 </style>
 <rect x=".75" y=".75" width="1198.5" height="398.5" rx="26" fill="#faf9f5" stroke="#e6e3db" stroke-width="1.5"/>
