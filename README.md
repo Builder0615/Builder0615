@@ -77,6 +77,15 @@ Android 通过 ADB 识别设备，使用 scrcpy 投屏。iPhone 通过 AirPlay �
 
 我参与开发的两款 Android 应用在 Google Play 合计下载超过 **100 万次**。
 
+<details>
+<summary>查看应用与上架记录</summary>
+
+- **F1 Rockets VPN**　[Android 版 · Uptodown](https://f1-rockets-vpn-fast-and-private.en.uptodown.com/android) · [PRO 版上架记录 · Chrome-Stats](https://chrome-stats.com/d/com.netspeedup.jerry)
+- **Hyena VPN**　[App Store](https://apps.apple.com/us/app/hyena-vpn-secure-fast/id6474533448)（需使用非国区 Apple 账号查看）
+- **Asita 智能健身**　[应用宝](https://sj.qq.com/appdetail/net.asita.asita_x.asita_x) · [小米应用商店](https://app.mi.com/details?id=net.asita.asita_x.asita_x) · [App Store](https://apps.apple.com/cn/app/asita/id1642441886) · [Google Play](https://play.google.com/store/apps/details?id=net.asita.asita_x.asita_x)
+
+</details>
+
 - **稳定性**　追查应用退出时的卡顿，修复 ZeroMQ 断连阻塞主线程导致的 ANR，以及并发释放资源时的崩溃。
 - **跨端组件**　用 Jetpack Compose 和 SwiftUI 实现同一套反馈流程，支持附上截图、视频和日志。
 - **硬件接入**　为热敏打印机处理图片，用大津法和双峰均值法选取灰度阈值，让黑白小票上的图案更清晰。
