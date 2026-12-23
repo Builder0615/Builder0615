@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="300" viewBox="0 0 460 300" role="img">
+<title>小黑下载 · 视频预览与下载进度</title>
+<defs>
+  <pattern id="dot" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.2" fill="#1a1a18" opacity=".12"/></pattern>
+  <pattern id="shade" width="5" height="5" patternTransform="rotate(30)" patternUnits="userSpaceOnUse"><path d="M0 0v5" stroke="#1c1817" stroke-width="2.4" opacity=".6"/></pattern>
+  <linearGradient id="screen" x2=".4" y2="1"><stop stop-color="#906ff2"/><stop offset="1" stop-color="#6948c4"/></linearGradient>
+</defs>
+<style>
+@media (prefers-reduced-motion: no-preference) {
+  .progress { transform-origin: 119px 227px; animation: load 1.1s .5s ease-out backwards }
+  .arrow { animation: drop .48s 1.38s cubic-bezier(.3,.1,.2,1) }
+  .wink { transform-origin: 202px 94px; animation: wink .32s 1.76s ease-in-out }
+}
+@keyframes load { from {transform:scaleX(.15)} }
+@keyframes drop { 40% { transform:translateY(4px) } }
+@keyframes wink { 45%,65% { transform:scaleY(.08) } }
+</style>
+<rect width="460" height="300" rx="24" fill="#e8dff8"/><rect width="460" height="300" rx="24" fill="url(#dot)"/>
+<g stroke="#131214" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M293 137Q360 121 346 78C334 39 389 36 383 89Q378 155 303 166Z" fill="#232024"/>
+  <path d="M358 61q13-7 16 16" fill="none" stroke="#c9c4c3" stroke-width="3"/>
+  <g transform="rotate(-6 193 94)">
+    <path d="M128 133Q99 125 111 87L115 34Q116 24 125 29L161 52Q188 44 218 52L257 27Q263 24 265 35L270 81Q285 113 253 135L232 162H153Z" fill="#232024"/>
+    <path d="M123 45 146 59 121 72ZM256 43 257 71 235 57Z" fill="#ff8b69"/>
+    <path d="M135 80q9-19 26-18M166 60l9-1" stroke="#867e82" fill="none" stroke-width="3.7"/>
+    <path d="M125 102 88 89m36 21-39 4m168-16 40-13m-34 22 39 4" fill="none"/>
+    <path d="M164 109q10 10 19-3 10 13 19 3" fill="none" stroke="#fff4e6" stroke-width="3.4"/>
+    <path d="M179 99h10l-6 5Z" fill="#ffa077" stroke="#ffa077" stroke-width="2"/>
+    <ellipse cx="154" cy="90" rx="11" ry="15" fill="#fff9eb" stroke="none"/>
+    <ellipse cx="158" cy="91" rx="5" ry="9" fill="#141315" stroke="none"/>
+    <g class="wink">
+      <ellipse cx="218" cy="92" rx="11" ry="15" fill="#fff9eb" stroke="none"/>
+      <ellipse cx="222" cy="93" rx="5" ry="9" fill="#141315" stroke="none"/>
+    </g>
+  </g>
+  <g transform="rotate(-5 208 190)">
+    <rect x="97" y="125" width="236" height="132" rx="18" fill="#b9adbb"/>
+    <rect x="97" y="125" width="236" height="132" rx="18" fill="url(#shade)"/>
+    <rect x="91" y="118" width="236" height="132" rx="18" fill="#fff9ed"/>
+    <rect x="105" y="130" width="208" height="80" rx="9" fill="url(#screen)"/>
+    <path d="M148 131h20l-39 77h-17Zm26 0h8l-38 77h-9Z" fill="#fff" opacity=".17" stroke="none"/>
+    <path d="m189 151q0-6 6-3l40 21q5 3-1 6l-40 22q-5 2-5-4Z"/>
+    <path d="m185 147q0-6 6-3l40 21q5 3-1 6l-40 22q-5 2-5-4Z" fill="#fffdf1"/>
+    <path d="M116 227H299" stroke-width="8"/>
+    <path class="progress" d="M119 227H262" stroke="#ff652f" stroke-width="5"/>
+    <circle cx="301" cy="227" r="8" fill="#fff9ed" stroke-width="3"/>
+    <path d="M124 120c-1-24 46-27 45 0 0 24-42 22-45 0ZM241 118c-1-23 43-26 44-2 1 22-42 24-44 2Z" fill="#29262a"/>
+    <path d="m138 128 2 6m9-7 2 7m104-9 2 6m9-7 2 6" stroke="#827c80" stroke-width="2.7"/>
+  </g>
+  <circle cx="327" cy="191" r="56" fill="#19171a"/>
+  <circle cx="324" cy="186" r="56" fill="#ff652d"/>
+  <path d="M280 175q4-19 22-26m6-3 3-1" stroke="#ffdfbe" stroke-width="5" fill="none"/>
+  <path class="arrow" d="M313 150H335V179H354L324 209 294 179H313Z" fill="#fff8ed" stroke-width="3.6"/>
+  <path d="M299 218H349" stroke-width="6"/>
+  <path d="M309 40Q310 57 324 60Q310 61 309 79Q308 61 295 60Q308 57 309 40Z" fill="#ff652d" stroke-width="2.1"/>
+  <path d="M63 138Q64 154 76 155Q64 156 63 173Q62 156 50 155Q62 154 63 138Z" fill="#151316" stroke-width="2.1"/>
+  <path d="M387 136 399 124m-7 24 17-4" stroke-width="4.5"/>
+</g>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="300" viewBox="0 0 460 300" role="img">
+<title>来财 Amazon Agent · 报表分析与人工复核</title>
+<defs>
+  <pattern id="dot" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.2" fill="#1a1a18" opacity=".12"/></pattern>
+  <pattern id="hatch" width="5" height="5" patternTransform="rotate(34)" patternUnits="userSpaceOnUse"><path d="M0 0v5" stroke="#211906" stroke-width="1.6" opacity=".54"/></pattern>
+</defs>
+<style>
+@media (prefers-reduced-motion: no-preference) {
+  .trend { stroke-dasharray: 200; animation: trace .76s .15s ease-out backwards }
+  .review { stroke-dasharray: 200; animation: trace .46s 1s ease-out backwards }
+}
+@keyframes trace { from { stroke-dashoffset: 200 } to { stroke-dashoffset: 0 } }
+</style>
+<rect width="460" height="300" rx="24" fill="#ffebbf"/><rect width="460" height="300" rx="24" fill="url(#dot)"/>
+<g stroke="#1b1915" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.4">
+  <g transform="rotate(-8 214 145)">
+    <rect x="134" y="38" width="176" height="218" rx="13" fill="#201e19"/>
+    <rect x="130" y="34" width="176" height="218" rx="13" fill="#e4d7bf"/>
+    <rect x="125" y="29" width="176" height="218" rx="13" fill="#fffaf0"/>
+    <path fill="#ffc351" d="M165 32h93v13l-5 3h-82l-6-3Z"/>
+    <path d="M149 69h68m-68 11h43" stroke-width="6"/>
+    <path d="M144 101h139m-139 24h139m-139 24h139m-139 24h139" stroke-width="1.5" stroke-dasharray="3 5" opacity=".48"/>
+    <path d="M151 184v-33h19v33m13 0v-54h20v54m13 0v-45h19v45m13 0v-76h20v76" fill="#48b182" stroke-width="2.8"/>
+    <path d="M144 185h139M146 203h120m-120 12h85m-85 12h109" stroke-width="3"/>
+    <path class="trend" d="M145 136 192 99 226 115 277 72" fill="none" stroke="#ec501e" stroke-width="8"/>
+    <path d="m256 71 24-4-3 24" fill="#ec501e" stroke="#ec501e" stroke-width="4"/>
+    <circle cx="192" cy="99" r="6" fill="#fffaf0"/>
+    <circle cx="226" cy="115" r="6" fill="#fffaf0"/>
+  </g>
+  <g transform="rotate(-5 115 206)">
+    <path fill="#d88e3b" d="M56 163 118 140 181 162 180 231 119 259 57 231Z"/>
+    <path d="M56 163 118 140 181 162 119 189Z" fill="#ffd988"/>
+    <path d="M56 163 119 189V259L57 231Z" fill="#ffbc52"/>
+    <path d="M119 189 181 162 180 231 119 259Z" fill="url(#hatch)" stroke-width="1.8"/>
+    <path d="M78 154 98 148 157 172v30l-5-2-4 6-4-2-5 5v-29Z" fill="#ffefcd" stroke-width="2.4"/>
+    <path d="M67 190 103 205V229L67 214Z" fill="#fffaeb" stroke-width="2.2"/>
+    <path d="M73 198 96 208m-23-3 13 6" stroke-width="2.3"/>
+  </g>
+  <g>
+    <path d="m322 189 28 25-14 15-28-26" fill="#ffeacc"/>
+    <path d="M327 228Q322 223 327 218L342 202Q346 198 352 203L389 237Q398 245 391 253L381 264Q374 270 366 264Z" fill="#f06025"/>
+    <path d="m346 212 35 31" stroke="#ffddae" stroke-width="5"/>
+    <path d="m331 229 19-21m-13 26 19-20" stroke-width="2"/>
+    <circle cx="288" cy="162" r="62" fill="#24221e"/>
+    <circle cx="284" cy="157" r="62" fill="#fffbef"/>
+    <circle cx="284" cy="157" r="51" fill="#8cdaca"/>
+    <path d="M237 177A51 51 0 0 0 334 151Q319 201 237 177Z" fill="#41b497" stroke="none"/>
+    <path d="M245 144q7-19 27-25m12-1 4 1" stroke="#fffdf2" fill="none" stroke-width="6"/>
+    <path class="review" d="m257 158 19 19 35-39" fill="none" stroke-width="12"/>
+  </g>
+  <path d="M77 59 94 76M98 45 105 64M62 84 85 91" stroke-width="5"/>
+  <path d="M346 45q1 22 17 24-16 1-17 23-1-22-17-23 16-2 17-24Z" fill="#f7652c" stroke-width="2"/>
+  <path d="M386 109q0 14 11 16-11 1-11 16-1-15-12-16 11-2 12-16Z" fill="#1b1915"/>
+</g>
+</svg>

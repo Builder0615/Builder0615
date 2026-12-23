@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="300" viewBox="0 0 460 300" role="img">
+<title>Pose Guide · 对照绿色姿势轮廓拍摄照片</title>
+<defs>
+  <pattern id="dot" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.2" fill="#1a1a18" opacity=".12"/></pattern>
+  <pattern id="hatch" width="4" height="4" patternTransform="rotate(32)" patternUnits="userSpaceOnUse"><path d="M0 0v4" stroke="#171b18" stroke-width="2" opacity=".6"/></pattern>
+  <linearGradient id="view" x2=".18" y2="1"><stop stop-color="#405850"/><stop offset="1" stop-color="#18332f"/></linearGradient>
+  <radialGradient id="lens" cx=".3" cy=".17" r=".8"><stop stop-color="#8ae8c1"/><stop offset=".36" stop-color="#368483"/><stop offset="1" stop-color="#172e30"/></radialGradient>
+</defs>
+<style>
+@media (prefers-reduced-motion: no-preference) {
+  .focus { transform-origin:180px 140px; animation:focus .7s .72s ease-out backwards }
+  .flash { transform-origin:354px 72px; animation:flash .48s 1.44s ease-out }
+}
+@keyframes focus { from { opacity:.5; transform:scale(1.1) } 72% { transform:scale(.96) } }
+@keyframes flash { 45% { transform:scale(1.26); fill:#fffbcc } }
+</style>
+<rect width="460" height="300" rx="24" fill="#d8efde"/><rect width="460" height="300" rx="24" fill="url(#dot)"/>
+<g stroke="#181a17" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="translate(-13 0) rotate(-10 183 147)">
+    <rect x="112" y="33" width="152" height="238" rx="24" fill="#c3bfb3"/>
+    <rect x="112" y="33" width="152" height="238" rx="24" fill="url(#hatch)"/>
+    <rect x="105" y="29" width="152" height="238" rx="24" fill="#fff9ee"/>
+    <rect x="114" y="38" width="134" height="220" rx="17" fill="url(#view)"/>
+    <path d="M159 39v217m44-217v217M115 106h132m-132 66h132" opacity=".38" fill="none" stroke="#f2fff8" stroke-width="1.4"/>
+    <rect x="162" y="44" width="39" height="8" rx="4" stroke="none" fill="#141915"/>
+    <path d="M115 218H247V240Q247 257 230 257H132Q115 257 115 240Z" stroke="none" fill="#191c1a"/>
+    <circle cx="181" cy="237" r="14" stroke="#fff8e9" stroke-width="2.4" fill="none"/>
+    <circle cx="181" cy="237" r="10" fill="#fff8e9" stroke="none"/>
+    <rect x="129" y="230" width="15" height="15" rx="3" stroke="none" fill="#a4e93f"/>
+    <path d="M219 230q10-2 11 7l3-4m-6 11q-11 2-11-7l-3 4" fill="none" stroke="#fff9ee" stroke-width="2.4"/>
+    <g class="focus" stroke="#fff9ec" stroke-width="3" fill="none">
+      <path d="M127 83V67H142M220 67H235V83M235 189V205H220M142 205H127V189"/>
+    </g>
+    <g transform="translate(10.5 8) scale(.94)" fill="#b9fa58" fill-opacity=".1" stroke="#bbfa56" stroke-width="4.6">
+      <circle cx="177" cy="87" r="13"/>
+      <path d="M163 105 146 90 150 70Q150 66 146 65Q142 64 141 69L135 92 155 116 166 132 157 153 147 191 137 196Q133 199 139 201L155 200 170 166 184 147 196 167 205 197 222 201Q229 200 224 196L214 190 206 154 191 131 198 116 211 125 226 104Q229 97 222 98L209 113 195 104 184 103 177 111 171 104Z"/>
+      <path d="m167 132 24-1" stroke-width="2.4"/>
+    </g>
+  </g>
+  <g transform="translate(8 0) rotate(9 306 191)">
+    <path d="M248 143V125Q248 120 253 120H279Q284 120 284 125V143" fill="#faf7eb"/>
+    <path d="m274 144 13-25h52l12 25" fill="#fff9ee"/>
+    <rect x="230" y="143" width="166" height="102" rx="15" fill="#232924"/>
+    <rect x="224" y="137" width="166" height="102" rx="15" fill="#fff9ec"/>
+    <path d="M225 163H389V222H225Z" fill="#242824"/>
+    <path d="M237 164V221M245 164V221M253 164V221" stroke="#4f5350" stroke-width="3.5"/>
+    <path d="M299 128h26" stroke-width="5"/>
+    <rect x="355" y="146" width="22" height="10" rx="2" fill="#97e9bf" stroke-width="2.6"/>
+    <circle cx="243" cy="150" r="6" fill="#f66435" stroke-width="2.6"/>
+    <circle cx="317" cy="193" r="53" fill="#212723"/>
+    <circle cx="311" cy="187" r="53" fill="#fffaf2"/>
+    <circle cx="311" cy="187" r="45" fill="#333b35"/>
+    <circle cx="311" cy="187" r="35" fill="url(#lens)"/>
+    <circle cx="311" cy="187" r="18" fill="#141b1a"/>
+    <circle cx="298" cy="174" r="9" fill="#fffaf1" stroke="none"/>
+    <path d="M338 189q-1 16-18 22" stroke="#9cddb6" stroke-width="3.4" fill="none"/>
+  </g>
+  <path class="flash" d="M354 47Q355 70 375 72Q355 74 354 97Q353 74 333 72Q353 70 354 47Z" fill="#bcfa59" stroke-width="2.5"/>
+  <path transform="translate(-15 0)" d="M70 147Q72 164 83 165Q72 166 70 183Q68 166 57 165Q68 164 70 147Z" fill="#181a17" stroke-width="2"/>
+  <path d="m300 97-10-18m25 10 3-25m14 33 10-8" stroke-width="4.6"/>
+</g>
+</svg>

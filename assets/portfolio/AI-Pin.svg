@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="460" height="300" viewBox="0 0 460 300" role="img">
+<title>AI DOU · 拼豆图纸和镊子</title>
+<defs>
+  <pattern id="dot" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.2" fill="#1a1a18" opacity=".12"/></pattern>
+  <pattern id="pegs" x="85" y="58" width="18" height="18" patternUnits="userSpaceOnUse">
+    <circle cx="9" cy="9" r="2.6" fill="#d4cbbc" stroke="#a49d93" stroke-width="1.1"/>
+  </pattern>
+  <pattern id="shade" width="4" height="4" patternTransform="rotate(32)" patternUnits="userSpaceOnUse"><path d="M0 0v4" stroke="#332d2c" stroke-width="2" opacity=".4"/></pattern>
+  <g id="bead" stroke-width="1.2" stroke="#231a19">
+    <circle cy="1.2" r="8.5"/>
+    <circle cy="-1.3" r="8.2"/>
+    <circle cy="-1.3" r="3.1" fill="#35252a" stroke="none"/>
+    <path d="M-5-4.5q1.3-2.3 4.5-2.5" fill="none" stroke-width="1.8" stroke="#fff" opacity=".79"/>
+  </g>
+</defs>
+<style>
+@media (prefers-reduced-motion: no-preference) {
+  .place { animation: place .74s .56s cubic-bezier(.45,0,.35,1) }
+  .heart { transform-origin:184px 148px; animation: beat .46s 1.22s ease-out }
+}
+@keyframes place { 50% { transform: translate(-13px,13px) } }
+@keyframes beat { 46% { transform: scale(1.05) } }
+</style>
+<rect width="460" height="300" rx="24" fill="#dce8fa"/><rect width="460" height="300" rx="24" fill="url(#dot)"/>
+<g stroke="#1b1917" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round">
+  <g transform="rotate(-9 184 148)">
+    <rect x="81" y="50" width="216" height="207" rx="15" fill="#1b1917"/>
+    <rect x="78" y="48" width="216" height="207" rx="15" fill="#d9cebc"/>
+    <rect x="78" y="48" width="216" height="207" rx="15" fill="url(#shade)"/>
+    <rect x="76" y="42" width="216" height="207" rx="15" fill="#fff9eb"/>
+    <rect x="85" y="54" width="198" height="184" rx="7" fill="url(#pegs)" stroke="#b5a999" stroke-width="1.5"/>
+    <g class="heart">
+    <g transform="translate(94 67)">
+      <use xlink:href="#bead" fill="#242221" x="36"/><use xlink:href="#bead" fill="#242221" x="54"/><use xlink:href="#bead" fill="#242221" x="126"/><use xlink:href="#bead" fill="#242221" x="144"/>
+    </g>
+    <g transform="translate(94 85)">
+      <use xlink:href="#bead" fill="#242221" x="18"/><use xlink:href="#bead" fill="#ff5350" x="36"/><use xlink:href="#bead" fill="#ff5350" x="54"/><use xlink:href="#bead" fill="#242221" x="72"/><use xlink:href="#bead" fill="#242221" x="108"/><use xlink:href="#bead" fill="#ff5350" x="126"/><use xlink:href="#bead" fill="#ff5350" x="144"/><use xlink:href="#bead" fill="#242221" x="162"/>
+    </g>
+    <g transform="translate(94 103)">
+      <use xlink:href="#bead" fill="#242221" x="0"/><use xlink:href="#bead" fill="#ff5350" x="18"/><use xlink:href="#bead" fill="#fffaf1" x="36"/><use xlink:href="#bead" fill="#fffaf1" x="54"/><use xlink:href="#bead" fill="#ff5350" x="72"/><use xlink:href="#bead" fill="#242221" x="90"/><use xlink:href="#bead" fill="#ff5350" x="108"/><use xlink:href="#bead" fill="#ff5350" x="126"/><use xlink:href="#bead" fill="#ff5350" x="144"/><use xlink:href="#bead" fill="#ff5350" x="162"/><use xlink:href="#bead" fill="#242221" x="180"/>
+    </g>
+    <g transform="translate(94 121)">
+      <use xlink:href="#bead" fill="#242221" x="0"/><use xlink:href="#bead" fill="#ff5350" x="18"/><use xlink:href="#bead" fill="#fffaf1" x="36"/><use xlink:href="#bead" fill="#ff5350" x="54"/><use xlink:href="#bead" fill="#ff5350" x="72"/><use xlink:href="#bead" fill="#ff5350" x="90"/><use xlink:href="#bead" fill="#ff5350" x="108"/><use xlink:href="#bead" fill="#ff5350" x="126"/><use xlink:href="#bead" fill="#ff5350" x="144"/><use xlink:href="#bead" fill="#ff5350" x="162"/><use xlink:href="#bead" fill="#242221" x="180"/>
+    </g>
+    <g transform="translate(94 139)">
+      <use xlink:href="#bead" fill="#242221" x="0"/><use xlink:href="#bead" fill="#ff5350" x="18"/><use xlink:href="#bead" fill="#ff5350" x="36"/><use xlink:href="#bead" fill="#ff5350" x="54"/><use xlink:href="#bead" fill="#ff5350" x="72"/><use xlink:href="#bead" fill="#ff5350" x="90"/><use xlink:href="#bead" fill="#ff5350" x="108"/><use xlink:href="#bead" fill="#ff5350" x="126"/><use xlink:href="#bead" fill="#ff5350" x="144"/><use xlink:href="#bead" fill="#d92b42" x="162"/><use xlink:href="#bead" fill="#242221" x="180"/>
+    </g>
+    <g transform="translate(94 157)">
+      <use xlink:href="#bead" fill="#242221" x="18"/><use xlink:href="#bead" fill="#ff5350" x="36"/><use xlink:href="#bead" fill="#ff5350" x="54"/><use xlink:href="#bead" fill="#ff5350" x="72"/><use xlink:href="#bead" fill="#ff5350" x="90"/><use xlink:href="#bead" fill="#ff5350" x="108"/><use xlink:href="#bead" fill="#ff5350" x="126"/><use xlink:href="#bead" fill="#d92b42" x="144"/><use xlink:href="#bead" fill="#242221" x="162"/>
+    </g>
+    <g transform="translate(94 175)">
+      <use xlink:href="#bead" fill="#242221" x="36"/><use xlink:href="#bead" fill="#ff5350" x="54"/><use xlink:href="#bead" fill="#ff5350" x="72"/><use xlink:href="#bead" fill="#ff5350" x="90"/><use xlink:href="#bead" fill="#ff5350" x="108"/><use xlink:href="#bead" fill="#d92b42" x="126"/><use xlink:href="#bead" fill="#242221" x="144"/>
+    </g>
+    <g transform="translate(94 193)">
+      <use xlink:href="#bead" fill="#242221" x="54"/><use xlink:href="#bead" fill="#ff5350" x="72"/><use xlink:href="#bead" fill="#ff5350" x="90"/><use xlink:href="#bead" fill="#d92b42" x="108"/><use xlink:href="#bead" fill="#242221" x="126"/>
+    </g>
+    <g transform="translate(94 211)">
+      <use xlink:href="#bead" fill="#242221" x="72"/><use xlink:href="#bead" fill="#d92b42" x="90"/><use xlink:href="#bead" fill="#242221" x="108"/>
+    </g>
+    <g transform="translate(94 229)">
+      <use xlink:href="#bead" fill="#242221" x="90"/>
+    </g>
+    </g>
+  </g>
+  <g class="place">
+    <g transform="rotate(-41 301 141)">
+      <use xlink:href="#bead" fill="#ff5350" transform="translate(293 141) scale(1.42)"/>
+      <path d="M292 127 346 110Q374 101 416 115Q446 127 428 154L411 158 410 137Q382 124 350 124L298 132Z" fill="#d2dbe7"/>
+      <path d="M292 154 350 155Q387 154 424 136L433 130Q443 159 416 168L359 171 300 160Z" fill="#fffaf3"/>
+      <path d="M299 159 350 165 421 161Q434 156 435 141L437 151Q434 166 420 170L360 176Z" fill="#9eabb9"/>
+      <path d="M363 153v9m9-10v10m9-12v11m9-13v12m9-15v14" stroke-width="2"/>
+      <path d="M349 115q32-8 61 4" stroke="#fff" stroke-width="4" fill="none"/>
+    </g>
+  </g>
+  <use xlink:href="#bead" transform="translate(325 217) rotate(18) scale(2.2)" fill="#2d8ddf"/>
+  <use xlink:href="#bead" transform="translate(366 191) rotate(-28) scale(1.72)" fill="#ffc238"/>
+  <use xlink:href="#bead" transform="translate(360 244) rotate(27) scale(1.52)" fill="#ff5350"/>
+  <path d="M310 37Q311 54 323 55Q311 56 310 73Q309 56 297 55Q309 54 310 37Z" fill="#ffbf42" stroke-width="2"/>
+  <path d="M63 196Q64 209 73 210Q64 211 63 224Q62 211 53 210Q62 209 63 196Z" fill="#191919" stroke-width="2"/>
+  <path d="M353 149l19-5m-15 14 16 4" stroke-width="4.4"/>
+</g>
+</svg>

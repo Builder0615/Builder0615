@@ -11,18 +11,73 @@
 
 ## <img src="assets/portfolio/star.svg" width="21" alt=""> 精选项目
 
-<a href="https://github.com/Builder0615/phonebridge"><img align="right" width="21%" src="assets/portfolio/phonebridge.svg" alt="PhoneBridge 多设备投屏"></a>
+<a href="https://github.com/Builder0615/money-income-release"><img align="right" width="21%" src="assets/portfolio/money-income.svg" alt="来财分析 Amazon 运营报表"></a>
 
-### [PhoneBridge](https://github.com/Builder0615/phonebridge) · 快投屏
+### [来财 Amazon Agent](https://github.com/Builder0615/money-income-release) · 运营分析
 
-在 macOS 和 Windows 上给每台手机开一个投屏窗口。操作 Android 设备时，键鼠只控制当前选中的那台。
+导入 Amazon 的订单、库存或广告报表，找出异常。来财会在分析草稿里列出判断依据和需要复核的问题。
 
-`Rust` `Tauri 2` `React`　 [下载桌面版 ↗](https://github.com/Builder0615/phonebridge/releases/latest)
+`Electron` `React` `TypeScript`　 [下载 Mac 版 ↗](https://github.com/Builder0615/money-income-release/releases/latest)
 
 <details>
-<summary>连接手机与排查问题</summary>
+<summary>从一份报表开始</summary>
 
-Android 通过 ADB 识别设备，使用 scrcpy 投屏。iPhone 通过 AirPlay 投屏，键鼠操作需单独配置。连接失败时，可以先用应用内的环境检查，再查看[故障排查指南](https://github.com/Builder0615/phonebridge/blob/main/doc/TROUBLESHOOTING.md)。
+1. 在搭载 Apple 芯片的 Mac 上安装来财，在设置中添加模型服务商并选择文本模型。
+2. 将一份 CSV 报表导入资料中心，按站点和周期保存快照。店铺数据由你手动导入。
+3. 在工作台询问「哪些商品的库存需要优先复核？」，再对照原表检查依据。使用云端模型时，所选资料会发送给你配置的服务商。
+
+</details>
+
+---
+
+<img align="right" width="21%" src="assets/portfolio/AI-Pin.svg" alt="AI DOU 拼豆图纸与镊子">
+
+### AI DOU · 拼豆助手
+
+把照片转成拼豆图纸，按手里的拼豆品牌匹配色号。动手前可以逐格修图，查看每种颜色要用多少颗。
+
+`Android` `Kotlin` `Jetpack Compose`
+
+<details>
+<summary>从照片到第一张拼豆图纸</summary>
+
+1. 在「创作」里选好品牌色盘，从相册导入一张图片，设定图纸尺寸和颜色数量。
+2. 放大画布，打开坐标和色号，用吸色、画笔和填充工具调整细节。
+3. 保存作品，在「我的作品」里导出带色号的图纸，在「我的色系」里核对用量和库存。
+
+</details>
+
+---
+
+<a href="https://photo-guide-poses.pages.dev/"><img align="right" width="21%" src="assets/portfolio/photo_guide.svg" alt="Pose Guide 取景框中的姿势轮廓"></a>
+
+### [Pose Guide](https://photo-guide-poses.pages.dev/) · 姿势指南
+
+从 1,344 个姿势中选一个，把示范轮廓叠在取景框上，照着调整站位和手脚位置。拍完可以打开示范对比动作。
+
+`Kotlin` `Swift` `CameraX` `Vision`　 [浏览姿势库 ↗](https://photo-guide-poses.pages.dev/)
+
+<details>
+<summary>试拍「活力侧步」</summary>
+
+在应用里搜索编号 **364**，点「开始对照拍摄」。点快门旁的缩略图，拖动、缩放示范图，把透明度调到 0% 就只剩绿色轮廓。保存的照片里不会出现示范、网格或提示。
+
+</details>
+
+---
+
+<a href="https://github.com/Builder0615/cat-download/tree/main/android"><img align="right" width="21%" src="assets/portfolio/cat-download.svg" alt="小黑下载的黑猫与媒体播放器"></a>
+
+### [小黑下载](https://github.com/Builder0615/cat-download/tree/main/android) · Cat Download
+
+基于 OmniGet（现 [LibreGet](https://github.com/OpenSelena/libreget)）二次开发的 Android 客户端。在手机上解析链接、预览视频，再选清晰度或只保存音频。
+
+`Kotlin` `Jetpack Compose` `FFmpeg`　 [下载 Android 版 ↗](https://github.com/Builder0615/cat-download/releases/latest)
+
+<details>
+<summary>从链接到本地文件</summary>
+
+在 Android 8.0 及以上设备上安装 APK，粘贴有权下载的媒体链接。首页的黑猫会随解析进度变换动作。预览后点「下载」选择格式，在下载页可以暂停、继续、重试或分享文件。
 
 </details>
 
@@ -45,34 +100,6 @@ Android 通过 ADB 识别设备，使用 scrcpy 投屏。iPhone 通过 AirPlay �
 
 </details>
 
----
-
-<a href="https://github.com/Builder0615/mask-book"><img align="right" width="21%" src="assets/portfolio/mask-book.svg" alt="mask-read 阅读扩展"></a>
-
-### [mask-read](https://github.com/Builder0615/mask-book) · 阅读扩展
-
-在 VS Code 侧栏选书，用快捷键在状态栏逐行阅读 EPUB、PDF 和 TXT 电子书。
-
-`TypeScript` `VS Code API`　 [安装扩展 ↗](https://marketplace.visualstudio.com/items?itemName=builder0615.mask-read)
-
-<details>
-<summary>离线安装与常用快捷键</summary>
-
-也可以从 [GitHub Releases](https://github.com/Builder0615/mask-book/releases/latest) 下载 VSIX，在 VS Code 中选择「从 VSIX 安装」。
-
-| 默认快捷键 | 操作 |
-| --- | --- |
-| <kbd>Alt</kbd> + <kbd>←</kbd> / <kbd>→</kbd> | 上一行 / 下一行 |
-| <kbd>Alt</kbd> + <kbd>↑</kbd> / <kbd>↓</kbd> | 上一章 / 下一章 |
-| <kbd>Alt</kbd> + <kbd>Space</kbd> | 显示或隐藏阅读行 |
-
-</details>
-
----
-
-- **[来财](https://github.com/Builder0615/money-income-release)** · 分析本地导入的 Amazon 运营报告，提供桌面版下载。
-- **[Cat Download](https://github.com/Builder0615/cat-download)** · 基于 OmniGet（现 [LibreGet](https://github.com/OpenSelena/libreget)）二次开发的下载工具。
-
 ## <img src="assets/portfolio/star.svg" width="21" alt=""> 移动端实践
 
 我参与开发的两款 Android 应用在 Google Play 合计下载超过 **100 万次**。
@@ -90,6 +117,6 @@ Android 通过 ADB 识别设备，使用 scrcpy 投屏。iPhone 通过 AirPlay �
 - **跨端组件**　用 Jetpack Compose 和 SwiftUI 实现同一套反馈流程，支持附上截图、视频和日志。
 - **硬件接入**　为热敏打印机处理图片，用大津法和双峰均值法选取灰度阈值，让黑白小票上的图案更清晰。
 
-**联系我**　[1206632173@qq.com](mailto:1206632173@qq.com)
+**联系我**　[个人主页 ↗](https://site.builder.work.gd/)　·　[1206632173@qq.com](mailto:1206632173@qq.com)
 
 [浏览全部公开仓库 →](https://github.com/Builder0615?tab=repositories)　·　[和我交流](https://github.com/Builder0615/Builder0615/issues)
