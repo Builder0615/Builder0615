@@ -13,11 +13,11 @@
 
 <a href="https://github.com/Builder0615/money-income-release"><img align="right" width="21%" src="assets/portfolio/money-income.svg" alt="来财分析 Amazon 运营报表"></a>
 
-### [来财 Amazon Agent](https://github.com/Builder0615/money-income-release) · 运营分析
+### [来财 Amazon Agent](https://github.com/Builder0615/money-income-release)
 
 导入 Amazon 的订单、库存或广告报表，找出异常。来财会在分析草稿里列出判断依据和需要复核的问题。
 
-`Electron` `React` `TypeScript`　 [下载 Mac 版 ↗](https://github.com/Builder0615/money-income-release/releases/latest)
+`Electron` `React` `TypeScript`　[Mac 版 ↗](https://github.com/Builder0615/money-income-release/releases/latest)
 
 <details>
 <summary>从一份报表开始</summary>
@@ -55,7 +55,7 @@
 
 从 1,344 个姿势中选一个，把示范轮廓叠在取景框上，照着调整站位和手脚位置。拍完可以打开示范对比动作。
 
-`Kotlin` `Swift` `CameraX` `Vision`　 [浏览姿势库 ↗](https://photo-guide-poses.pages.dev/)
+`Kotlin` `Swift` `CameraX` `Vision`　[姿势库 ↗](https://photo-guide-poses.pages.dev/)
 
 <details>
 <summary>试拍「活力侧步」</summary>
@@ -72,7 +72,7 @@
 
 基于 OmniGet（现 [LibreGet](https://github.com/OpenSelena/libreget)）二次开发的 Android 客户端。在手机上解析链接、预览视频，再选清晰度或只保存音频。
 
-`Kotlin` `Jetpack Compose` `FFmpeg`　 [下载 Android 版 ↗](https://github.com/Builder0615/cat-download/releases/latest)
+`Kotlin` `Compose` `FFmpeg`　[下载 APK ↗](https://github.com/Builder0615/cat-download/releases/latest)
 
 <details>
 <summary>从链接到本地文件</summary>
@@ -89,7 +89,7 @@
 
 接入自己的图像服务，用照片试穿衣服并导出海报。也可以在「灵感」页同时生成三套搭配。
 
-`Flutter` `Dart`　 [下载 Android 版 ↗](https://github.com/Builder0615/my-style/releases/latest)
+`Flutter` `Dart`　[下载 APK ↗](https://github.com/Builder0615/my-style/releases/latest)
 
 <details>
 <summary>第一次试穿</summary>
